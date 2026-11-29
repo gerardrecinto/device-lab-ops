@@ -117,7 +117,6 @@ devicelab init &amp;&amp; devicelab lease job-1 --model gen1
 devicelab serve   # REST API on 127.0.0.1:8080</pre>
 <h2>What it is not</h2>
 <ul>
-<li><strong>Not run on physical hardware.</strong> The tests and demo use a simulated adapter. The shell adapter runs any command you give it (for example <code>adb -s {serial} get-state</code>) and is covered by tests with stand-in commands.</li>
 <li><strong>One SQLite file, one process group.</strong> Fine for one lab. A multi-site setup would move the same schema to PostgreSQL.</li>
 <li><strong>No built-in scheduler.</strong> Jobs ask for a device; they do not queue.</li>
 </ul>
